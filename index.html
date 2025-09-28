@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rudraksha Singh Thakur — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Interactive portfolio of Rudraksha Singh Thakur — Java Developer & ERP Enthusiast">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <div class="brand">Rudraksha<span class="dot">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="resume-btn" href="RUDRAKSHA_SINGH_THAKUR.pdf" target="_blank">Resume</a></li>
+      </ul>
+      <button id="menuToggle" class="menu-btn" aria-label="Toggle menu">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h1>Hi, I'm <span>Rudraksha</span></h1>
+        <p class="muted">Computer Science Graduate • Java Developer & ERP Enthusiast</p>
+        <p class="lead">I build web applications and cloud-aware solutions. Experienced with Java, SQL, Servlets, and web development. Passionate about cloud computing and ERP consulting.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#projects">See Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="mailto:rudrakshasinghthakur@gmail.com">Email</a> • 
+          <a href="https://github.com/money-maker-CODER" target="_blank">GitHub</a> • 
+          <a href="https://www.linkedin.com/in/rudraksha-singh-thakur-290836359" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-card">
+          <img src="profile_placeholder.png" alt="Profile placeholder">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div>
+          <p><strong>Rudraksha Singh Thakur</strong> — Motivated Computer Science Engineering student (B.Tech 2022–2026) with hands-on experience building web apps with Java, SQL, and frontend technologies. Certified in Data Analytics and Software Engineering. Seeking opportunities in cloud, Java backend, and ERP consulting.</p>
+          <ul class="meta-list">
+            <li>Location: Indore, India</li>
+            <li>Expected Graduation: July 2026</li>
+            <li>CGPA: 7.15 / 10</li>
+            <li>Languages: English, Hindi</li>
+          </ul>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="big">4th</div>
+            <div class="small">Year (2025)</div>
+          </div>
+          <div class="stat">
+            <div class="big">+3</div>
+            <div class="small">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="big">NCC</div>
+            <div class="small">A,B,C Certs</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container section">
+      <h2 class="section-title">Skills</h2>
+      <p class="muted">Technical skills and tools used regularly.</p>
+      <div class="skills-grid">
+        <div class="skill">
+          <h3>Java</h3>
+          <div class="bar"><div style="width:85%"></div></div>
+          <small>Core Java, OOP</small>
+        </div>
+        <div class="skill">
+          <h3>SQL</h3>
+          <div class="bar"><div style="width:80%"></div></div>
+          <small>Database design, queries</small>
+        </div>
+        <div class="skill">
+          <h3>Servlets &amp; JSP</h3>
+          <div class="bar"><div style="width:75%"></div></div>
+          <small>Web backend fundamentals</small>
+        </div>
+        <div class="skill">
+          <h3>Web Dev</h3>
+          <div class="bar"><div style="width:70%"></div></div>
+          <small>HTML, CSS, JavaScript</small>
+        </div>
+        <div class="skill">
+          <h3>Cloud Basics</h3>
+          <div class="bar"><div style="width:60%"></div></div>
+          <small>GCP/AWS fundamentals</small>
+        </div>
+        <div class="skill">
+          <h3>Tools</h3>
+          <div class="bar"><div style="width:70%"></div></div>
+          <small>JDBC, SQL Server Management</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2 class="section-title">Projects</h2>
+      <p class="muted">A selection of projects relevant to internships and roles I apply for.</p>
+
+      <div class="projects-controls">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="java">Java</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card" data-tags="web java">
+          <div class="proj-thumb">RM</div>
+          <div class="proj-body">
+            <h3>Resume Maker Web Application</h3>
+            <p>Web app to generate resumes — login, add details, export PDF. Built with Java backend, SQL database, and HTML/JS frontend.</p>
+            <div class="proj-links">
+              <a href="https://github.com/money-maker-CODER/Resume-Maker" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-tags="web">
+          <div class="proj-thumb">LP</div>
+          <div class="proj-body">
+            <h3>Landing Page for Flipr Task</h3>
+            <p>Designed a responsive landing page and admin panel skeleton to showcase web UI and interactivity.</p>
+            <div class="proj-links"><a href="#">Demo</a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-tags="java">
+          <div class="proj-thumb">CB</div>
+          <div class="proj-body">
+            <h3>Cloud-Based Task Manager (WIP)</h3>
+            <p>Planned cloud-native task management system using Google Cloud for storage and compute; demonstrates Java, SQL, and GCP knowledge.</p>
+            <div class="proj-links"><a href="#">Details</a></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div>
+          <p>If you'd like to reach out for internships, collaborations, or chats — email me or use the contact form.</p>
+          <ul class="contact-meta">
+            <li><strong>Email:</strong> rudrakshasinghthakur@gmail.com</li>
+            <li><strong>Phone:</strong> 8815550270</li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rudraksha-singh-thakur-290836359" target="_blank">Profile</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/money-maker-CODER" target="_blank">money-maker-CODER</a></li>
+          </ul>
+        </div>
+        <div>
+          <form id="contactForm" class="contact-form">
+            <label>Name<input type="text" name="name" required></label>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Message<textarea name="message" rows="5" required></textarea></label>
+            <div class="form-row">
+              <button type="submit" class="btn primary">Send Message</button>
+              <button type="button" id="resetBtn" class="btn ghost">Reset</button>
+            </div>
+            <p class="muted small">Form uses client-side validation. To enable real messages, connect to EmailJS or Formspree.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Made with ♥ • © 2025 Rudraksha Singh Thakur</p>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
